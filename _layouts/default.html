@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" and page.url != "/index.html" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-toggle" type="button" aria-label="Open the menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Multiplayer Online Template</span>
+    </a>
+    <nav class="toplinks" aria-label="Main">
+      <a href="{{ '/getting-started.html' | relative_url }}">Getting Started</a>
+      <a href="{{ '/troubleshooting.html' | relative_url }}">Troubleshooting</a>
+      <a class="demo-button" href="{{ '/demo/' | relative_url }}">
+        <span class="play" aria-hidden="true"></span>Try the web demo
+      </a>
+    </nav>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <nav id="site-nav" aria-label="Documentation">
+        <p class="nav-group">Start here</p>
+        <a href="{{ '/' | relative_url }}">Overview</a>
+        <a href="{{ '/getting-started.html' | relative_url }}">Getting Started</a>
+        <a href="{{ '/two-looks.html' | relative_url }}">Playful and Realistic</a>
+        <a href="{{ '/new-game.html' | relative_url }}">Your First Game</a>
+
+        <p class="nav-group"><span class="dot dot-depth"></span>Building</p>
+        <a href="{{ '/building-blocks.html' | relative_url }}">Building Blocks</a>
+        <a href="{{ '/movement-cameras.html' | relative_url }}">Movement and Cameras</a>
+        <a href="{{ '/characters.html' | relative_url }}">Characters</a>
+        <a href="{{ '/interface.html' | relative_url }}">Menus and HUD</a>
+        <a href="{{ '/voice-chat.html' | relative_url }}">Voice Chat</a>
+
+        <p class="nav-group"><span class="dot dot-air"></span>Online</p>
+        <a href="{{ '/online.html' | relative_url }}">Online Play</a>
+        <a href="{{ '/network-feel.html' | relative_url }}">Network Delay</a>
+        <a href="{{ '/web-builds.html' | relative_url }}">Browser Builds</a>
+        <a href="{{ '/testing.html' | relative_url }}">Testing</a>
+
+        <p class="nav-group">Reference</p>
+        <a href="{{ '/scripting-api.html' | relative_url }}">Classes and Modules</a>
+        <a href="{{ '/troubleshooting.html' | relative_url }}">Troubleshooting</a>
+        <a href="{{ '/changelog.html' | relative_url }}">Changelog</a>
+      </nav>
+      <a class="sidebar-demo" href="{{ '/demo/' | relative_url }}">
+        <span class="play" aria-hidden="true"></span>
+        <span><strong>Web demo</strong><br>Play alone at once, or send a link to a friend.</span>
+      </a>
+    </aside>
+
+    <main class="content">
+      {% if page.url == "/" or page.url == "/index.html" %}
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Unity 6 · URP · Netcode for GameObjects · Desktop and browser</p>
+          <h1 class="hero-title">An online co-op game that already works. Make it yours.</h1>
+          <p class="hero-lead">Sessions with join codes, players, cameras, physics objects, voice chat, menus and rounds for 1 to 4 players. As a playful party game or as a serious one, from the same code.</p>
+          <div class="hero-actions">
+            <a class="demo-button big" href="{{ '/demo/' | relative_url }}"><span class="play" aria-hidden="true"></span>Try the web demo</a>
+            <a class="ghost-button" href="{{ '/getting-started.html' | relative_url }}">Get started</a>
+          </div>
+        </div>
+        <div class="scene-cards">
+          <a class="scene-card" href="{{ '/demo/' | relative_url }}"><img src="{{ '/Images/town.jpg' | relative_url }}" alt=""><span>Playful: play it</span></a>
+          <a class="scene-card" href="{{ '/demo/realistic/' | relative_url }}"><img src="{{ '/Images/facility.jpg' | relative_url }}" alt=""><span>Realistic: play it</span></a>
+          <a class="scene-card" href="{{ '/building-blocks.html' | relative_url }}"><img src="{{ '/Images/physics.jpg' | relative_url }}" alt=""><span>Physics objects</span></a>
+          <a class="scene-card" href="{{ '/characters.html' | relative_url }}"><img src="{{ '/Images/characters.jpg' | relative_url }}" alt=""><span>Characters</span></a>
+        </div>
+      </section>
+      {% endif %}
+
+      <div class="page">
+        <article class="markdown">
+          {{ content }}
+        </article>
+        <aside class="toc" id="toc" aria-label="On this page"></aside>
+      </div>
+
+      <nav class="pager" id="pager" aria-label="Previous and next page"></nav>
+
+      <footer class="footer">
+        Multiplayer Online Template · Sebastian Escobar ·
+        <a href="{{ '/demo/' | relative_url }}">Web demo</a> · <a href="{{ '/demo/realistic/' | relative_url }}">Realistic demo</a> ·
+        <a href="https://github.com/Keyblee/MultiplayerOnlineTemplateDocumentation/issues">Support</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

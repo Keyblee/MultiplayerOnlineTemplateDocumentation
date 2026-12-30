@@ -1,0 +1,16 @@
+title: Multiplayer Online Template
+description: "A complete online co-op base for Unity 6: sessions with join codes, players, physics objects, voice chat, menus and rounds, on desktop and in the browser."
+exclude: ["*.meta", "README.md"]
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
